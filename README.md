@@ -123,3 +123,8 @@ Real runnable source f819d4eadf96f9e672199d484feb1ee210b007e4. Pointer and keybo
 The dim sum code (the dim sum surprise, its switch and the dim sum release code
 names) can never be turned off and may not be modified, removed or bypassed
 without written permission. See `LICENSE`.
+
+## Feature conditions
+
+Each feature the software ships is protected by its own condition in `LICENSE`. No one may modify,
+remove, disable or bypass a protected feature without written permission.
